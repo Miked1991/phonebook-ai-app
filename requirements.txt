@@ -1,0 +1,12 @@
+# Python 3.13 Compatible Versions (2026)
+streamlit
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+chromadb
+pypdf
+python-dotenv
+sentence-transformers
+dotenv
+langchain-chroma 
